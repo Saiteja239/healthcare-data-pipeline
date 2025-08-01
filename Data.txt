@@ -1,0 +1,16 @@
+patient_id,name,age,gender,diagnosis,date_of_visit,medication,payment_type
+1,John Doe,45,M,Diabetes,2024-11-12,Metformin,Insurance
+2,Jane Smith,39,F,Hypertension,2025-02-05,Lisinopril,Self-Pay
+3,Alice Ray,29,F,Asthma,2025-01-18,Albuterol,Medicare
+4,Mark Lee,52,M,Heart Disease,2024-12-22,Aspirin,Insurance
+5,Maria Lopez,63,F,Osteoarthritis,2025-07-09,Ibuprofen,Medicare
+6,David Kim,34,M,Allergy,2024-09-13,Loratadine,Self-Pay
+7,Susan Green,48,F,Depression,2025-05-10,Sertraline,Insurance
+8,James Patel,60,M,Diabetes,2024-10-30,Insulin,Medicaid
+9,Emma Watson,26,F,Anxiety,2025-06-01,Escitalopram,Self-Pay
+10,Robert Brown,58,M,Chronic Kidney Disease,2024-08-19,Lisinopril,Insurance
+11,Olivia White,,F,Asthma,2025-03-12,Montelukast,Medicare
+12,Kevin Nguyen,43,M,Hypertension,2025-01-03,Amlodipine,Insurance
+13,Sophia Davis,37,F,PCOS,2024-11-29,Spironolactone,Self-Pay
+14,Brian Clark,50,M,High Cholesterol,2025-04-15,Atorvastatin,Medicare
+15,Nancy Wilson,55,F,Thyroid Disorder,2025-02-20,Levothyroxine,Insurance
